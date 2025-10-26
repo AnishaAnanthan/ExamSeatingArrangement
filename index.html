@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Seating Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Exam Seating Planner</h2>
+
+    <div class="main-content">
+      <!-- Left Column: Inputs -->
+      <div class="inputs-column">
+        <div class="grid-dimensions">
+          <h3>Seating Dimensions</h3>
+          <label>Seating Rows: <input type="number" id="rows" min="1" value="5"></label>
+          <label>Seating Columns: <input type="number" id="cols" min="1" value="6"></label>
+        </div>
+
+        <div class="departments-column">
+          <h3>Departments</h3>
+          <div id="deptInputs"></div>
+          <button id="addDept">+ Add Department</button>
+        </div>
+
+        <div class="generate-controls">
+          <button id="generate">Seating Arrangement</button>
+          <button id="shuffle">Shuffling</button>
+        </div>
+      </div>
+
+      <!-- Right Column: Seating Chart -->
+      <div class="seating-column">
+        <div class="chart-controls">
+          <button id="download">Download Chart</button>
+        </div>
+        <div id="seatingArea"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</body>
+</html>
